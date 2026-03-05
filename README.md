@@ -2,6 +2,11 @@
 
 A React-based Customer Support Ticket System that lets support teams view, track, and resolve customer tickets in real time.
 
+## 🔗 Links
+
+- **Live Site:** [cs-ticket-system-project-hr.netlify.app](https://cs-ticket-system-project-hr.netlify.app/)
+- **GitHub Repository:** [github.com/hridoy997/CS-Ticket-System](https://github.com/hridoy997/CS-Ticket-System.git)
+
 ## Live Features
 
 - **Navbar** — Sticky navigation bar with logo, menu links, and a "+ New Ticket" button. Collapses to hamburger menu on mobile.
@@ -45,12 +50,12 @@ const element = React.createElement("h1", null, "Hello, world!");
 
 ### What is the difference between State and Props?
 
-| | **State** | **Props** |
-|---|---|---|
-| **Owned by** | The component itself | The parent component |
-| **Mutable?** | Yes — via `setState` / `useState` | No — read-only inside the child |
-| **Purpose** | Tracks internal data that changes over time | Passes data & callbacks down to children |
-| **Example** | `const [count, setCount] = useState(0)` | `<Banner inProgressCount={3} />` |
+|              | **State**                                   | **Props**                                |
+| ------------ | ------------------------------------------- | ---------------------------------------- |
+| **Owned by** | The component itself                        | The parent component                     |
+| **Mutable?** | Yes — via `setState` / `useState`           | No — read-only inside the child          |
+| **Purpose**  | Tracks internal data that changes over time | Passes data & callbacks down to children |
+| **Example**  | `const [count, setCount] = useState(0)`     | `<Banner inProgressCount={3} />`         |
 
 In this project, `tickets`, `taskList`, and `resolvedList` are **state** managed in `App`. The counts passed to `<Banner>` and the handlers passed to `<TicketCard>` are **props**.
 
@@ -76,6 +81,7 @@ React batches state updates and re-renders the component (and its children) when
 The most common pattern is **lifting state up** — moving the shared state to the closest common ancestor and passing it down via props.
 
 In this project, `App` owns `tickets`, `taskList`, and `resolvedList`. It passes:
+
 - Data down as props (`tasks={taskList}`)
 - Updater functions down as callback props (`onAddToTask={handleAddToTask}`)
 

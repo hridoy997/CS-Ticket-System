@@ -25,6 +25,14 @@
     grid-template-columns: 1fr;
     padding: 20px 24px 48px;
   }
+
+  .main-section > aside {
+    order: -1;
+  }
+
+  .tickets-area {
+    order: 1;
+  }
 }
 
 @media (max-width: 640px) {
